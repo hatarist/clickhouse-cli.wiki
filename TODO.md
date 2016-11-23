@@ -7,3 +7,4 @@
    * helpers
    * `hello` support
    * `select` support
+ - query database / better query history
