@@ -1,5 +1,6 @@
 ### 0.1.x
  - ~~rewrite parsing with `sqlparse`~~
+ - ~~add query termination on Ctrl+C~~
  - add autocompletion for fields / `WHERE` / `GROUP BY` / `ORDER BY`
 
 ### 0.2.x
