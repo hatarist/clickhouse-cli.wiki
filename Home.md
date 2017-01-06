@@ -1,1 +1,2 @@
+ - [CHANGELOG](https://github.com/hatarist/clickhouse-cli/wiki/CHANGELOG)
  - [TODO](https://github.com/hatarist/clickhouse-cli/wiki/TODO)
