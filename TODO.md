@@ -5,11 +5,13 @@
    * support column aliases too (`AS`)
 
 ### 0.2.x
- - binary protocol
+ - show progress bar (via `http_headers_progress_interval_ms`)
+ - add tests
+
+
+### 0.5.x
+ - binary protocol?
    * helpers
    * `hello` support
    * `select` support
  - query database / better query history
-
-### 0.3.x
- - add tests
