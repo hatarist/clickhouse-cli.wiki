@@ -1,3 +1,7 @@
+## 0.1.9 (2017-01-25)
+ - Added INTO OUTFILE support
+ - Added (an optional; enabled by default) pager for the data display
+
 ## 0.1.8 (2017-01-06)
  - Added basic field autocompletion (subqueries aren't supported yet)
  - Added TSV* format alias support
