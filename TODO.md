@@ -7,6 +7,7 @@
 ### 0.2.x
  - show progress bar (via `http_headers_progress_interval_ms`)
  - add tests
+ - add python 2.7 support?
 
 
 ### 0.5.x
