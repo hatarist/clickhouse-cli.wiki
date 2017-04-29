@@ -5,14 +5,14 @@
    * support column aliases too (`AS`)
 
 ### 0.2.x
+ - pgcli-powered autocompletion
  - show progress bar (via `http_headers_progress_interval_ms`)
- - add tests
- - add python 2.7 support?
 
+### 0.3.x
+ - tests
 
 ### 0.5.x
- - binary protocol?
-   * helpers
-   * `hello` support
-   * `select` support
- - query database / better query history
+ - binary protocol support:
+   * from scratch?
+   * clickhouse-cpp binding support?
+ - saving queries / convenient query management
