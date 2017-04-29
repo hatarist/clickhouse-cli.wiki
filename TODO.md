@@ -5,7 +5,7 @@
    * support column aliases too (`AS`)
 
 ### 0.2.x
- - pgcli-powered autocompletion
+ - ~~pgcli-powered autocompletion~~
  - show progress bar (via `http_headers_progress_interval_ms`)
 
 ### 0.3.x
