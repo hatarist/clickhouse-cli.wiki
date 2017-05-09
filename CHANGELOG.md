@@ -1,5 +1,29 @@
+## 0.2.1 (2017-05-09)
+ - Added our own User-Agent to the HTTP requests (it is `clickhouse-cli/0.2.1` now instead of the `python-requests/2.13.0`)
+ - Added an option to disable syntax highlighting completely (#8)
+ - Added options for the HTTP connection timeout
+ - Improved code formatting (#6; Thanks, @iamthen0ise!)
+ - Improved request handling (sends GET methods for the read-only queries; POST otherwise)
+
+## 0.2.0 (2017-04-29)
+ - Added an (insecure) option for the default password in the configuration file (#5)
+ - Improved autocompletion a lot (derived from [pgcli](https://github.com/dbcli/pgcli))
+ - Improved `SET` support
+ - Fixed password support
+
+## 0.1.9.7 (2017-04-27)
+ - Added `\G` (`FORMAT Vertical`) support (#3; Thanks, @DamnWidget!)
+ - Added defaults section to the configuration file
+ - Fixed handling of the responses with the X-ClickHouse-Progress header (#1)
+ - Fixed `INTO OUTFILE`
+ - Fixed numerous stdin/file input processing issues (#4)
+ - Fixed encoding problems (#2; Thanks, @DamnWidget!)
+ - Improved autocompletion (RENAME TABLE)
+ - Improved README
+ - Disabled HTTP compression by default
+
 ## 0.1.9 (2017-01-25)
- - Added INTO OUTFILE support
+ - Added `INTO OUTFILE` support
  - Added (an optional; enabled by default) pager for the data display
 
 ## 0.1.8 (2017-01-06)
