@@ -1,3 +1,8 @@
+## 0.2.2 (2017-06-03)
+ - Added multiple input files support
+ - Added .gz file support that sends the gzipped data on the fly
+ - Added \p option to force the pager to show even if it's not enabled. (if there's enough data to display without pager, it still won't show though)
+
 ## 0.2.1 (2017-05-09)
  - Added our own User-Agent to the HTTP requests (it is `clickhouse-cli/0.2.1` now instead of the `python-requests/2.13.0`)
  - Added an option to disable syntax highlighting completely (#8)
